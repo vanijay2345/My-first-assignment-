@@ -5,7 +5,7 @@
     box-sizing: border-box;
 }
 .picture{
-    background-image: url(../rehersal/image/1000091009.jpg);
+    background-image: url(./image/1000091009.jpg);
     width: 40vw;
     height: 100vh;
     background-position: center;
@@ -65,4 +65,30 @@ margin-top: 40px;
 .input button:hover{
     background-color: black;
     color: #fff;
+}
+@media (max-width:768px) {
+    .container{
+        display: flex;
+        flex-direction: column;
+    }
+    .picture{
+        width: 100vw;
+        height: 90vh;
+    }
+    .text{
+        padding: 0;
+    }
+    .First input{
+    width: 200px;
+    height: 40px;   
+}
+input{
+    width: 430px;
+    height: 40px;
+}
+.input button{
+    width: 430px;
+    height: 40px;
+    background-color: blue;
+
 }
